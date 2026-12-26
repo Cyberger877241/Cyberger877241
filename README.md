@@ -1,9 +1,8 @@
 ## Hi, I'm Kavin 👋
 
-🎓 4th Year at University of Maryland, Baltimore County, B.S. in Information Systems (AI/ML Concentration)
-
-- Marketing & AI Consultant
+- GTM & AI Engineer
 - Content Creator (47k+): Instagram @quant_kavin & LinkedIn
+- New grad BS Information Systems
 
 ### 📫 How to Reach Me:
 LinkedIn: www.linkedin.com/in/kavin-manivannan-0b13a6264
